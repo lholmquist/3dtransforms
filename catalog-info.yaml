@@ -1,0 +1,10 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: 3dtransforms
+  annotations:
+    github.com/project-slug: lholmquist/3dtransforms
+spec:
+  type: other
+  lifecycle: unknown
+  owner: user:default/lholmquist
